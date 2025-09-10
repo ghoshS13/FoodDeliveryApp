@@ -1,0 +1,25 @@
+{
+  "name": "react-practce",
+  "version": "1.0.0",
+  "description": "React practice by me",
+  "scripts": {
+    "start": " parcel index.html",
+    "build": " parcel build index.html",
+    "test": "jest"
+  },
+  "keywords": [
+    "react"
+  ],
+  "author": "Shayak",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.12",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^6.22.0",
+    "tailwindcss": "^4.1.12"
+  }
+}
